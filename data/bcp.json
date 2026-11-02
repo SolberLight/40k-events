@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-10-26T09:54:21.145983+00:00",
- "start": "2025-10-26",
- "end": "2028-04-26",
+ "fetchedAt": "2026-11-02T12:06:52.448273+00:00",
+ "start": "2025-11-02",
+ "end": "2028-05-03",
  "events": [
   {
    "source": "bcp",
@@ -1863,7 +1863,7 @@
    "capacity": 16,
    "rounds": 4,
    "teamEvent": false,
-   "started": false,
+   "started": true,
    "ended": false,
    "price": 4750,
    "currency": "eur",
@@ -1874,7 +1874,7 @@
    "organizer": "A12 EVENTS",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-09-20/5X4jbV9AcBVF.png",
    "description": "Date de prise en compte des sorties : 10.10.2026 à 23:59\n\nDate de rendu des listes : 24.10.2026 à 23:59\n Deadline de correction : 28.10.2026 à 23:59\n\nToutes les informations et l'event pack sur:\n\nhttps://pathtoglory.fr/",
-   "updatedAt": "2026-10-07T15:12:45.152Z"
+   "updatedAt": "2026-11-01T12:20:43.849Z"
   },
   {
    "source": "bcp",
@@ -1909,7 +1909,7 @@
    "organizer": "Mathieu Bach",
    "photo": null,
    "description": "Lien du règlement : https://drive.google.com/file/d/1WS_nmnN8VhdO2KBzSyNg41RNuYvcssKv/view?usp=sharing\n\nDates : 07 et 08 novembre\n\nAdresse : Château des Rohan, place du Général de Gaulle, 67700 SAVERNE\n\n100 joueurs \n\nScoring et ranking GW (victoire au point près, Winpath) \n\nServeur de l'event : https://discord.gg/GHrjjDr4jk",
-   "updatedAt": "2026-10-26T08:45:00.479Z"
+   "updatedAt": "2026-11-01T19:58:12.691Z"
   },
   {
    "source": "bcp",
@@ -1929,7 +1929,7 @@
    "country": "France",
    "lat": 45.1718056,
    "lon": 5.713231899999999,
-   "players": 14,
+   "players": 15,
    "capacity": 16,
    "rounds": 4,
    "teamEvent": false,
@@ -1941,7 +1941,7 @@
    "organizer": "Alexandre Turco",
    "photo": null,
    "description": "Tournoi 2000 pts au fight club grenoblois.",
-   "updatedAt": "2026-10-26T06:08:01.508Z"
+   "updatedAt": "2026-10-29T17:53:32.531Z"
   },
   {
    "source": "bcp",
@@ -1961,7 +1961,7 @@
    "country": "France",
    "lat": 48.8804585,
    "lon": 2.3659071,
-   "players": 5,
+   "players": 16,
    "capacity": 16,
    "rounds": 4,
    "teamEvent": false,
@@ -1976,7 +1976,7 @@
    "organizer": "Mathieu Bach",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-09-26/cpsLRxMd1F4i.png",
    "description": "Date de l'évènement : 14-15.11.2026\nDate de prise en compte des sorties : 31.10.2026 à 23:59\nDate de rendu des listes : 7.11.2026 à 23:59 \nDeadline de correction : 10.11.2026 à 23:59\nlien pour le paiement : \n\nhttps://www.billetweb.fr/path-to-glory-1-paris\n\nToutes les informations et l'event pack sur: \n\nhttps://pathtoglory.fr/",
-   "updatedAt": "2026-10-13T15:30:08.642Z"
+   "updatedAt": "2026-10-31T15:11:11.587Z"
   },
   {
    "source": "bcp",
@@ -2012,6 +2012,38 @@
   },
   {
    "source": "bcp",
+   "id": "bcp:5Ob0EgO1scc3",
+   "name": "PTG - WARGAME SPIRIT - PART 2",
+   "url": "https://www.bestcoastpairings.com/event/5Ob0EgO1scc3",
+   "game": "Warhammer 40,000",
+   "date": "2026-12-12",
+   "endDate": "2026-12-13",
+   "format": "solo",
+   "teamSize": null,
+   "venue": "WARGAME SPIRIT",
+   "address": "21 Bd Gambetta, 38000 Grenoble 38000, France",
+   "city": "Grenoble",
+   "region": "Auvergne-Rhône-Alpes",
+   "zip": "38000",
+   "country": "France",
+   "lat": 45.1894792,
+   "lon": 5.722658,
+   "players": 8,
+   "capacity": 16,
+   "rounds": 4,
+   "teamEvent": false,
+   "started": false,
+   "ended": false,
+   "price": 4750,
+   "currency": "eur",
+   "leagues": [],
+   "organizer": "A12 EVENTS",
+   "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-10-28/IiEkBmgGgpKl.png",
+   "description": "Date de l'évènement : 12-13.12.2026 \n\nDate de prise en compte des sorties : 28.11.2026 à 23:59 \n\nDate de rendu des listes : 05.12.2026 à 23:59\n\nDeadline de correction : 10.12.2026 à 23:59 \n\nToutes les informations et l'event pack sur: https://pathtoglory.fr/",
+   "updatedAt": "2026-10-31T09:22:56.691Z"
+  },
+  {
+   "source": "bcp",
    "id": "bcp:gcOpucez5RWK",
    "name": "GWC - Team 6 event",
    "url": "https://www.bestcoastpairings.com/event/gcOpucez5RWK",
@@ -2044,35 +2076,35 @@
   },
   {
    "source": "bcp",
-   "id": "bcp:4eahfaki3aRj",
-   "name": "PATH TO GLORY - THE WALL OF ICE",
-   "url": "https://www.bestcoastpairings.com/event/4eahfaki3aRj",
+   "id": "bcp:GTMPUnturu4d",
+   "name": "Bluff 2v2 8 Équipes",
+   "url": "https://www.bestcoastpairings.com/event/GTMPUnturu4d",
    "game": "Warhammer 40,000",
-   "date": "2027-02-06",
-   "endDate": "2027-02-07",
-   "format": "solo",
-   "teamSize": null,
-   "venue": "Espace Jean DOUSSET",
-   "address": "9 Rue de la jeunesse, 86170 Neuville-de-Poitou 86170, France",
-   "city": "Neuville-de-Poitou",
-   "region": "Nouvelle-Aquitaine",
-   "zip": "86170",
+   "date": "2027-02-27",
+   "endDate": "2027-02-28",
+   "format": "2v2",
+   "teamSize": 2,
+   "venue": "12 Rue du Stade, 35430 Saint-Guinoux, France",
+   "address": "12 Rue du Stade, 35430 Saint-Guinoux, France",
+   "city": "Saint-Guinoux",
+   "region": "Bretagne",
+   "zip": "35430",
    "country": "France",
-   "lat": 46.6807708,
-   "lon": 0.2377983,
+   "lat": 48.57701173859642,
+   "lon": -1.8793568015098572,
    "players": 0,
-   "capacity": 120,
-   "rounds": 5,
-   "teamEvent": false,
+   "capacity": 0,
+   "rounds": 4,
+   "teamEvent": true,
    "started": false,
    "ended": false,
-   "price": 9000,
-   "currency": "eur",
+   "price": 0,
+   "currency": "usd",
    "leagues": [],
-   "organizer": "A12 EVENTS",
-   "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-07-20/V9ytngZfK1Nf.png",
-   "description": "",
-   "updatedAt": "2026-08-10T18:03:05.159Z"
+   "organizer": "Tom LAUMAIN",
+   "photo": null,
+   "description": "Tournoi 2v2 40K (1000pts par joueur) , Règle de la Feq pour le 2v2.",
+   "updatedAt": "2026-10-28T15:47:42.821Z"
   },
   {
    "source": "bcp",
