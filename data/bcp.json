@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-11-16T12:31:35.551243+00:00",
- "start": "2025-11-16",
- "end": "2028-05-17",
+ "fetchedAt": "2026-11-23T14:11:12.871324+00:00",
+ "start": "2025-11-23",
+ "end": "2028-05-24",
  "events": [
   {
    "source": "bcp",
@@ -1832,7 +1832,7 @@
    "rounds": 4,
    "teamEvent": false,
    "started": true,
-   "ended": false,
+   "ended": true,
    "price": 4750,
    "currency": "eur",
    "leagues": [
@@ -1842,7 +1842,7 @@
    "organizer": "A12 EVENTS",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-09-20/5X4jbV9AcBVF.png",
    "description": "Date de prise en compte des sorties : 10.10.2026 à 23:59\n\nDate de rendu des listes : 24.10.2026 à 23:59\n Deadline de correction : 28.10.2026 à 23:59\n\nToutes les informations et l'event pack sur:\n\nhttps://pathtoglory.fr/",
-   "updatedAt": "2026-11-01T12:20:43.849Z"
+   "updatedAt": "2026-11-17T08:11:03.911Z"
   },
   {
    "source": "bcp",
@@ -2092,7 +2092,7 @@
    "country": "France",
    "lat": 47.2411214,
    "lon": 6.020516499999999,
-   "players": 4,
+   "players": 5,
    "capacity": 16,
    "rounds": 3,
    "teamEvent": false,
@@ -2104,7 +2104,7 @@
    "organizer": "Clément Mulson",
    "photo": null,
    "description": "",
-   "updatedAt": "2026-11-11T18:48:02.110Z"
+   "updatedAt": "2026-11-23T13:09:35.239Z"
   },
   {
    "source": "bcp",
@@ -2172,6 +2172,38 @@
   },
   {
    "source": "bcp",
+   "id": "bcp:psPUMLOAUrkn",
+   "name": "Tournoi de Noël 40K – I GUERRIERI",
+   "url": "https://www.bestcoastpairings.com/event/psPUMLOAUrkn",
+   "game": "Warhammer 40,000",
+   "date": "2026-12-12",
+   "endDate": "2026-12-13",
+   "format": "solo",
+   "teamSize": null,
+   "venue": "82 Rue Saint-Joseph, 20600 Bastia, France",
+   "address": "82 Rue Saint-Joseph, 20600 Bastia, France",
+   "city": "Bastia",
+   "region": "Corse",
+   "zip": "20600",
+   "country": "France",
+   "lat": 42.69049928607121,
+   "lon": 9.447161102045163,
+   "players": 0,
+   "capacity": 0,
+   "rounds": 4,
+   "teamEvent": false,
+   "started": false,
+   "ended": false,
+   "price": 0,
+   "currency": "usd",
+   "leagues": [],
+   "organizer": "Philippe GUIDINI",
+   "photo": null,
+   "description": "",
+   "updatedAt": "2026-11-23T12:50:55.303Z"
+  },
+  {
+   "source": "bcp",
    "id": "bcp:yR0vDnAo2viY",
    "name": "WARFORGE BASH#01",
    "url": "https://www.bestcoastpairings.com/event/yR0vDnAo2viY",
@@ -2220,7 +2252,7 @@
    "country": "France",
    "lat": 45.1718056,
    "lon": 5.713231899999999,
-   "players": 2,
+   "players": 7,
    "capacity": 28,
    "rounds": 4,
    "teamEvent": true,
@@ -2232,7 +2264,7 @@
    "organizer": "Alexandre Turco",
    "photo": null,
    "description": "Le Fight Club Grenoblois organise un tournoi en équipe de deux côte à côte, 1000 pts par joueurs. 4 rondes (2 samedi et 2 dimanche). 4 heures par rondes. Ambiance chill dans l'esprit de Noël.\n\nPaf: 20 euros/joueurs (nourriture non comprise, commerces à proximité pour acheter à manger). A régler ici:\nhttps://www.helloasso.com/associations/figurine-hobby-et-tournoi-club-grenoblois/evenements/tournoi-40k-fcg-2026\n\nAttention! Votre inscription ne sera valide qu'après le rendu de vos 2 liste et le payement des deux inscriptions.\n\nListes building:\n\n- format incursion (1000 pts). \n\n- Pas d'unité de +",
-   "updatedAt": "2026-11-12T19:16:07.497Z"
+   "updatedAt": "2026-11-23T05:42:38.253Z"
   },
   {
    "source": "bcp",
@@ -2348,7 +2380,7 @@
    "country": "France",
    "lat": 43.4432925,
    "lon": 6.639710099999999,
-   "players": 47,
+   "players": 53,
    "capacity": 100,
    "rounds": 5,
    "teamEvent": false,
@@ -2360,7 +2392,7 @@
    "organizer": "Cercle figurine Var Est",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-11-10/59UIlccxKWpE.png",
    "description": "Nous organisons la 3eme édition de notre Tournois GT Open Games Workshop. Cette année il se déroulera pendant le week end du 27 et 28 février 2027.\n\nDes goodies de bienvenue seront toujours au rendez-vous à l'effigie de notre 3eme édition.\n\nPour les meilleurs d'entre vous 2 Golden Tickets seront à gagner afin d'avoir votre place au World's Championship de Warhammer 40k.\n\nDes lots seront également à gagner pour les Best in Faction.\n\nLes repas du 27 midi et du 28 midi sont compris dans la PAF.\n\nLe règlement de la PAF s'effectue sur Helloasso.\n\nSeul le règlement sur Helloasso fait office de confi",
-   "updatedAt": "2026-11-16T07:40:00.808Z"
+   "updatedAt": "2026-11-22T16:44:54.225Z"
   },
   {
    "source": "bcp",
