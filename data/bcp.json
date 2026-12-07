@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-11-30T14:59:58.060901+00:00",
- "start": "2025-11-30",
- "end": "2028-05-31",
+ "fetchedAt": "2026-12-07T14:50:23.681749+00:00",
+ "start": "2025-12-07",
+ "end": "2028-06-07",
  "events": [
   {
    "source": "bcp",
@@ -2064,47 +2064,15 @@
    "capacity": 16,
    "rounds": 3,
    "teamEvent": false,
-   "started": false,
-   "ended": false,
+   "started": true,
+   "ended": true,
    "price": 0,
    "currency": "usd",
    "leagues": [],
    "organizer": "Clément Mulson",
    "photo": null,
    "description": "Voir avec César",
-   "updatedAt": "2026-11-29T23:11:07.179Z"
-  },
-  {
-   "source": "bcp",
-   "id": "bcp:DKICqtDqFiBv",
-   "name": "Le Tournoi des Pitous #6",
-   "url": "https://www.bestcoastpairings.com/event/DKICqtDqFiBv",
-   "game": "Warhammer 40,000",
-   "date": "2026-12-12",
-   "endDate": "2026-12-12",
-   "format": "solo",
-   "teamSize": null,
-   "venue": "Médiathèque Louis Aragon",
-   "address": "Médiathèque Louis Aragon, Quai des Anglais, 13500 Martigues 13500, France",
-   "city": "Martigues",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "zip": "13500",
-   "country": "France",
-   "lat": 43.4044058,
-   "lon": 5.0516458,
-   "players": 5,
-   "capacity": 16,
-   "rounds": 3,
-   "teamEvent": false,
-   "started": false,
-   "ended": false,
-   "price": 0,
-   "currency": "usd",
-   "leagues": [],
-   "organizer": "Julien Imbert",
-   "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-06-30/eEvoT9PjX99k.png",
-   "description": "Les Pitous de la Garrigue vous accueillent pour un tournoi individuel en 2000 pts format sur une journée (3 rondes).\n\n\nNombre de places : 16 joueurs\n\nLe Paf est de 15€ à régler par avance par le Helloasso et comprend : un petit déjeuner, eau et boissons en libre-service (soft ou bières)\n\nPour limiter le coût et garder nos tournois accessibles à tous, le repas ne sera pas inclus : chacun est libre de prendre son casse-croute. Pour ceux qui le souhaitent, une option repas est néanmoins prévue pour 6€ en plus sur Helloasso (le menu n'est pas encore défini mais lors de notre dernier tournoi, nous ",
-   "updatedAt": "2026-11-02T15:46:22.784Z"
+   "updatedAt": "2026-12-05T16:08:47.541Z"
   },
   {
    "source": "bcp",
@@ -2136,7 +2104,7 @@
    "organizer": "A12 EVENTS",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-10-28/IiEkBmgGgpKl.png",
    "description": "Date de l'évènement : 12-13.12.2026 \n\nDate de prise en compte des sorties : 28.11.2026 à 23:59 \n\nDate de rendu des listes : 05.12.2026 à 23:59\n\nDeadline de correction : 10.12.2026 à 23:59 \n\nToutes les informations et l'event pack sur: https://pathtoglory.fr/",
-   "updatedAt": "2026-11-07T12:01:57.673Z"
+   "updatedAt": "2026-12-07T07:58:42.077Z"
   },
   {
    "source": "bcp",
@@ -2156,7 +2124,7 @@
    "country": "France",
    "lat": 42.69049928607121,
    "lon": 9.447161102045163,
-   "players": 4,
+   "players": 5,
    "capacity": 10,
    "rounds": 4,
    "teamEvent": false,
@@ -2168,39 +2136,7 @@
    "organizer": "Philippe GUIDINI",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-11-25/JHed6kaHguJ4.png",
    "description": "L’association I GUERRIERI organise son tournoi de Noël de Warhammer 40,000, en format solo 1v1, à 2000 points (Force de Frappe). L’événement se jouera en V11 avec le Sceau Capitulaire 2026-2027 et le Warhammer Event Companion.\n\nLe tournoi comprend quatre rondes, avec un classement final et des récompenses. L’objectif reste avant tout de passer un bon moment entre passionnés, dans un esprit de convivialité et de fair-play.\n\n•  Dates : samedi 12 et dimanche 13 décembre 2026.\n\n•  Lieu : L’Octroi, 3 rue César-Vezzani, 20200 Bastia.\n\n•  Capacité : 10 joueurs.\n\n•  Participation aux frais : 20 € par ",
-   "updatedAt": "2026-11-25T20:05:31.506Z"
-  },
-  {
-   "source": "bcp",
-   "id": "bcp:yR0vDnAo2viY",
-   "name": "WARFORGE BASH#01",
-   "url": "https://www.bestcoastpairings.com/event/yR0vDnAo2viY",
-   "game": "Warhammer 40,000",
-   "date": "2026-12-13",
-   "endDate": "2026-12-13",
-   "format": "solo",
-   "teamSize": null,
-   "venue": "FRANCE",
-   "address": "Zone de la Valampe, 1 Av. de l'Homme À la Fenêtre, 13220 Châteauneuf-les-Martigues, France",
-   "city": "Châteauneuf-les-Martigues",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "zip": "13220",
-   "country": "France",
-   "lat": 43.39146386994494,
-   "lon": 5.143428025422265,
-   "players": 1,
-   "capacity": 16,
-   "rounds": 3,
-   "teamEvent": false,
-   "started": false,
-   "ended": false,
-   "price": 0,
-   "currency": "usd",
-   "leagues": [],
-   "organizer": "Alexandre Curulla",
-   "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-11-04/eWwGtIBisqEM.png",
-   "description": "Tournoi solo Warhammer 40.000 sur 3 rondes\n\nouverture 07h45 - Accueil (café offert)\n\nronde 01 : 08h15-11h30\n\nPause midi : 11h30-12h15\n\nronde 02 :12h15-15h30\n\nronde 03: 16h45 - 19h00\n\nFormat strike force, 2000pts. Armée WYSIWYG et entièrement peinte. Les figurines ne remplissant pas les conditions battle ready ne seront pas jouable.\n\ndate limite de rendu des listes vendredi 11 décembre, prise en compte de toutes les sorties avant cette date (🚩 Dataslate le 09 décembre probablement).\n\nPAF 20€ (sans repas)\n\nPAF 30€ (avec repas du midi + boisson)\n\nplaces limitées à 16 joueurs.",
-   "updatedAt": "2026-11-23T18:59:58.422Z"
+   "updatedAt": "2026-12-06T16:12:36.974Z"
   },
   {
    "source": "bcp",
@@ -2220,7 +2156,7 @@
    "country": "France",
    "lat": 45.1718056,
    "lon": 5.713231899999999,
-   "players": 10,
+   "players": 17,
    "capacity": 28,
    "rounds": 4,
    "teamEvent": true,
@@ -2232,7 +2168,7 @@
    "organizer": "Alexandre Turco",
    "photo": null,
    "description": "Le Fight Club Grenoblois organise un tournoi en équipe de deux côte à côte, 1000 pts par joueurs. 4 rondes (2 samedi et 2 dimanche). 4 heures par rondes. Ambiance chill dans l'esprit de Noël.\n\nPaf: 20 euros/joueurs (nourriture non comprise, commerces à proximité pour acheter à manger). A régler ici:\nhttps://www.helloasso.com/associations/figurine-hobby-et-tournoi-club-grenoblois/evenements/tournoi-40k-fcg-2026\n\nAttention! Votre inscription ne sera valide qu'après le rendu de vos 2 liste et le payement des deux inscriptions.\n\nListes building:\n\n- format incursion (1000 pts). \n\n- Pas d'unité de +",
-   "updatedAt": "2026-11-29T17:57:21.558Z"
+   "updatedAt": "2026-12-05T09:59:55.289Z"
   },
   {
    "source": "bcp",
@@ -2328,7 +2264,7 @@
    "organizer": "Renaud Perreau",
    "photo": null,
    "description": "L'association Eviajeux organise son tout premier tournoi Warhammer 40K en équipe de 2 joueurs !\n\nFormez votre binôme, préparez vos armées de 1 000 points chacun et venez vous affronter dans une ambiance conviviale et stratégique.\n\nRejoignez-nous pour cette première édition et partagez votre passion du hobby avec d'autres joueurs !",
-   "updatedAt": "2026-11-15T16:53:37.026Z"
+   "updatedAt": "2026-12-06T19:41:06.992Z"
   },
   {
    "source": "bcp",
@@ -2348,7 +2284,7 @@
    "country": "France",
    "lat": 43.4432925,
    "lon": 6.639710099999999,
-   "players": 58,
+   "players": 69,
    "capacity": 100,
    "rounds": 5,
    "teamEvent": false,
@@ -2360,7 +2296,7 @@
    "organizer": "Cercle figurine Var Est",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-11-10/59UIlccxKWpE.png",
    "description": "Nous organisons la 3eme édition de notre Tournois GT Open Games Workshop. Cette année il se déroulera pendant le week end du 27 et 28 février 2027.\n\nDes goodies de bienvenue seront toujours au rendez-vous à l'effigie de notre 3eme édition.\n\nPour les meilleurs d'entre vous 2 Golden Tickets seront à gagner afin d'avoir votre place au World's Championship de Warhammer 40k.\n\nDes lots seront également à gagner pour les Best in Faction.\n\nLes repas du 27 midi et du 28 midi sont compris dans la PAF.\n\nLe règlement de la PAF s'effectue sur Helloasso.\n\nSeul le règlement sur Helloasso fait office de confi",
-   "updatedAt": "2026-11-26T11:39:18.933Z"
+   "updatedAt": "2026-12-07T11:26:36.847Z"
   },
   {
    "source": "bcp",
