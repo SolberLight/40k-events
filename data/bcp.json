@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-14T20:32:52.723665+00:00",
- "start": "2025-12-14",
- "end": "2028-06-14",
+ "fetchedAt": "2026-12-21T11:36:46.383664+00:00",
+ "start": "2025-12-21",
+ "end": "2028-06-21",
  "events": [
   {
    "source": "bcp",
@@ -2224,7 +2224,7 @@
    "capacity": 28,
    "rounds": 4,
    "teamEvent": true,
-   "started": false,
+   "started": true,
    "ended": false,
    "price": 0,
    "currency": "usd",
@@ -2232,7 +2232,7 @@
    "organizer": "Alexandre Turco",
    "photo": null,
    "description": "Le Fight Club Grenoblois organise un tournoi en équipe de deux côte à côte, 1000 pts par joueurs. 4 rondes (2 samedi et 2 dimanche). 4 heures par rondes. Ambiance chill dans l'esprit de Noël.\n\nPaf: 20 euros/joueurs (nourriture non comprise, commerces à proximité pour acheter à manger). A régler ici:\nhttps://www.helloasso.com/associations/figurine-hobby-et-tournoi-club-grenoblois/evenements/tournoi-40k-fcg-2026\n\nAttention! Votre inscription ne sera valide qu'après le rendu de vos 2 liste et le payement des deux inscriptions.\n\nListes building:\n\n- format incursion (1000 pts). \n\n- Pas d'unité de +",
-   "updatedAt": "2026-12-13T12:23:03.979Z"
+   "updatedAt": "2026-12-20T12:57:34.949Z"
   },
   {
    "source": "bcp",
@@ -2284,7 +2284,7 @@
    "country": "France",
    "lat": 45.19118290000001,
    "lon": 5.6953882,
-   "players": 0,
+   "players": 13,
    "capacity": 0,
    "rounds": 4,
    "teamEvent": true,
@@ -2295,8 +2295,8 @@
    "leagues": [],
    "organizer": "Grenoble Wargame Club",
    "photo": null,
-   "description": "Bonjour\n\nTournoi de 6 équipes de 6.\n\nRondes fixes pour éviter de se réaffronter.\n\nLes équipes seront tirées au hasard et annoncés la semaine précédent l'événement.\n\nRONDE 1\n\nEquipe 1 vs Equipe 2\n\nEquipe 3 vs Equipe 4\n\nEquipe 5 vs Equipe 6\n\nRONDE 2\n\nEquipe 1 vs Equipe 4\n\nEquipe 3 vs Equipe 6\n\nEquipe 2 vs Equipe 5\n\nRONDE 3\n\nEquipe 1 vs Equipe 6\n\nEquipe 2 vs Equipe 4\n\nEquipe 3 vs Equipe 5\n\nRONDE 4\n\nEquipe 1 vs Equipe 3\n\nEquipe 2 vs Equipe 6\n\nEquipe 4 vs Equipe 5\n\nPaiement d'équipe à faire sur Helloasso (voir lien externe)\n\nDate de rendu des listes : 26.12.2026 (23h59)\nAnnonce des appariements : 0",
-   "updatedAt": "2026-12-09T22:18:44.681Z"
+   "description": "Bonjour\n\nTournoi de 6 équipes de 6.\n\nRondes fixes pour éviter de se réaffronter.\n\nLes équipes seront tirées au hasard et annoncés la semaine précédent l'événement.\n\nRONDE 1\n\nEquipe 1 vs Equipe 2\n\nEquipe 3 vs Equipe 4\n\nEquipe 5 vs Equipe 6\n\nRONDE 2\n\nEquipe 1 vs Equipe 4\n\nEquipe 3 vs Equipe 6\n\nEquipe 2 vs Equipe 5\n\nRONDE 3\n\nEquipe 1 vs Equipe 6\n\nEquipe 2 vs Equipe 4\n\nEquipe 3 vs Equipe 5\n\nRONDE 4\n\nEquipe 1 vs Equipe 3\n\nEquipe 2 vs Equipe 6\n\nEquipe 4 vs Equipe 5\n\nPaiement d'équipe à faire sur Helloasso (voir lien externe)\n\nDate de rendu des listes : 26.12.2026 (23h59)\n\nAnnonce des appariements : ",
+   "updatedAt": "2026-12-21T11:02:38.095Z"
   },
   {
    "source": "bcp",
@@ -2380,7 +2380,7 @@
    "country": "France",
    "lat": 43.4432925,
    "lon": 6.639710099999999,
-   "players": 82,
+   "players": 94,
    "capacity": 100,
    "rounds": 5,
    "teamEvent": false,
@@ -2392,7 +2392,7 @@
    "organizer": "Cercle figurine Var Est",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-11-10/59UIlccxKWpE.png",
    "description": "Nous organisons la 3eme édition de notre Tournois GT Open Games Workshop. Cette année il se déroulera pendant le week end du 27 et 28 février 2027.\n\nDes goodies de bienvenue seront toujours au rendez-vous à l'effigie de notre 3eme édition.\n\nPour les meilleurs d'entre vous 2 Golden Tickets seront à gagner afin d'avoir votre place au World's Championship de Warhammer 40k.\n\nDes lots seront également à gagner pour les Best in Faction.\n\nLes repas du 27 midi et du 28 midi sont compris dans la PAF.\n\nLe règlement de la PAF s'effectue sur Helloasso.\n\nSeul le règlement sur Helloasso fait office de confi",
-   "updatedAt": "2026-12-14T17:53:45.727Z"
+   "updatedAt": "2026-12-20T10:08:53.803Z"
   },
   {
    "source": "bcp",
@@ -2455,8 +2455,8 @@
    "leagues": [],
    "organizer": "A12 EVENTS",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-10-07/FJcmZFPcKbfm.png",
-   "description": "L'inscription des équipes se fait manuellement par les organisateurs après le paiement des équipes via la billetterie à partir du 24 octobre 2026 à 14:00 (Heure de Paris)\n\nLes coachs sont autorisés, l'inscription se fait également via la billetterie.\n\nToutes les informations et l'event pack sur:\nhttps://pathtoglory.fr/\n\nDate de prise en compte des sorties : 06.02.2027 à 23:59\nDate de rendu des listes : 13.02.2027 à 23:59\nDeadline de correction : 20.02.2027 à 23:59\n=======================\n8 Equipes de 5 joueurs\n08:00 Accueil des joueurs \n08:30-12:15 Ronde 1\n13:00-16:45 - Ronde 2\n17:15- 21:00 Ro",
-   "updatedAt": "2026-10-25T16:30:59.750Z"
+   "description": "L'inscription des équipes se fait manuellement par les organisateurs après le paiement des équipes via la billetterie à partir du 24 octobre 2026 à 14:00 (Heure de Paris)\n\nLes coachs sont autorisés, l'inscription se fait également via la billetterie.\n\nToutes les informations et l'event pack sur:\n\nhttps://pathtoglory.fr/\n\nDate de prise en compte des sorties : 06.02.2027 à 23:59\n\nDate de rendu des listes : 13.02.2027 à 23:59\n\nDeadline de correction : 20.02.2027 à 23:59\n\n=======================\n\n8 Equipes de 5 joueurs\n\n08:00 Accueil des joueurs \n\n08:30-12:15 Ronde 1\n\n13:00-16:45 - Ronde 2\n\n17:15-",
+   "updatedAt": "2026-12-15T00:53:54.481Z"
   }
  ]
 }
