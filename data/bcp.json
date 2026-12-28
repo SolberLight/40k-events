@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-21T11:36:46.383664+00:00",
- "start": "2025-12-21",
- "end": "2028-06-21",
+ "fetchedAt": "2026-12-28T12:53:23.425913+00:00",
+ "start": "2025-12-28",
+ "end": "2028-06-28",
  "events": [
   {
    "source": "bcp",
@@ -2284,7 +2284,7 @@
    "country": "France",
    "lat": 45.19118290000001,
    "lon": 5.6953882,
-   "players": 13,
+   "players": 36,
    "capacity": 0,
    "rounds": 4,
    "teamEvent": true,
@@ -2295,8 +2295,8 @@
    "leagues": [],
    "organizer": "Grenoble Wargame Club",
    "photo": null,
-   "description": "Bonjour\n\nTournoi de 6 équipes de 6.\n\nRondes fixes pour éviter de se réaffronter.\n\nLes équipes seront tirées au hasard et annoncés la semaine précédent l'événement.\n\nRONDE 1\n\nEquipe 1 vs Equipe 2\n\nEquipe 3 vs Equipe 4\n\nEquipe 5 vs Equipe 6\n\nRONDE 2\n\nEquipe 1 vs Equipe 4\n\nEquipe 3 vs Equipe 6\n\nEquipe 2 vs Equipe 5\n\nRONDE 3\n\nEquipe 1 vs Equipe 6\n\nEquipe 2 vs Equipe 4\n\nEquipe 3 vs Equipe 5\n\nRONDE 4\n\nEquipe 1 vs Equipe 3\n\nEquipe 2 vs Equipe 6\n\nEquipe 4 vs Equipe 5\n\nPaiement d'équipe à faire sur Helloasso (voir lien externe)\n\nDate de rendu des listes : 26.12.2026 (23h59)\n\nAnnonce des appariements : ",
-   "updatedAt": "2026-12-21T11:02:38.095Z"
+   "description": "Bonjour\n\nTournoi de 6 équipes de 6.\n\nRondes fixes pour éviter de se réaffronter.\n\nLes équipes seront tirées au hasard et annoncés la semaine précédent l'événement.\n\nRONDE 1\n\nEquipe 1 vs Equipe 2\n\nEquipe 3 vs Equipe 4\n\nEquipe 5 vs Equipe 6\n\nRONDE 2\n\nEquipe 1 vs Equipe 4\nEquipe 3 vs Equipe 6\nEquipe 2 vs Equipe 5\n\nRONDE 3\n\nEquipe 1 vs Equipe 6\nEquipe 2 vs Equipe 4\nEquipe 3 vs Equipe 5\n\nRONDE 4\n\nEquipe 1 vs Equipe 3\nEquipe 2 vs Equipe 6\nEquipe 4 vs Equipe 5\n\nPaiement d'équipe à faire sur Helloasso (voir lien externe)\n\nDate de rendu des listes : 26.12.2026 (23h59)\n\nRendu des corrections : 02.01.202",
+   "updatedAt": "2026-12-27T21:51:31.016Z"
   },
   {
    "source": "bcp",
@@ -2380,7 +2380,7 @@
    "country": "France",
    "lat": 43.4432925,
    "lon": 6.639710099999999,
-   "players": 94,
+   "players": 99,
    "capacity": 100,
    "rounds": 5,
    "teamEvent": false,
@@ -2392,7 +2392,7 @@
    "organizer": "Cercle figurine Var Est",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-11-10/59UIlccxKWpE.png",
    "description": "Nous organisons la 3eme édition de notre Tournois GT Open Games Workshop. Cette année il se déroulera pendant le week end du 27 et 28 février 2027.\n\nDes goodies de bienvenue seront toujours au rendez-vous à l'effigie de notre 3eme édition.\n\nPour les meilleurs d'entre vous 2 Golden Tickets seront à gagner afin d'avoir votre place au World's Championship de Warhammer 40k.\n\nDes lots seront également à gagner pour les Best in Faction.\n\nLes repas du 27 midi et du 28 midi sont compris dans la PAF.\n\nLe règlement de la PAF s'effectue sur Helloasso.\n\nSeul le règlement sur Helloasso fait office de confi",
-   "updatedAt": "2026-12-20T10:08:53.803Z"
+   "updatedAt": "2026-12-27T09:46:15.889Z"
   },
   {
    "source": "bcp",
@@ -2444,7 +2444,7 @@
    "country": "France",
    "lat": 45.586445,
    "lon": 5.2779289,
-   "players": 1,
+   "players": 3,
    "capacity": 8,
    "rounds": 5,
    "teamEvent": true,
@@ -2456,7 +2456,7 @@
    "organizer": "A12 EVENTS",
    "photo": "https://d17plg9ep1ptvd.cloudfront.net/2026-10-07/FJcmZFPcKbfm.png",
    "description": "L'inscription des équipes se fait manuellement par les organisateurs après le paiement des équipes via la billetterie à partir du 24 octobre 2026 à 14:00 (Heure de Paris)\n\nLes coachs sont autorisés, l'inscription se fait également via la billetterie.\n\nToutes les informations et l'event pack sur:\n\nhttps://pathtoglory.fr/\n\nDate de prise en compte des sorties : 06.02.2027 à 23:59\n\nDate de rendu des listes : 13.02.2027 à 23:59\n\nDeadline de correction : 20.02.2027 à 23:59\n\n=======================\n\n8 Equipes de 5 joueurs\n\n08:00 Accueil des joueurs \n\n08:30-12:15 Ronde 1\n\n13:00-16:45 - Ronde 2\n\n17:15-",
-   "updatedAt": "2026-12-15T00:53:54.481Z"
+   "updatedAt": "2026-12-21T11:50:48.124Z"
   }
  ]
 }
